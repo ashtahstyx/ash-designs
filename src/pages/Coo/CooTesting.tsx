@@ -100,18 +100,18 @@ const Coo = () => {
             </p>
             <p>
               Some vital suggestions included:
-              <ul>
-                <li>icons rather than just to show a simple paragraph.</li>
-                <li>
-                  a branded waypoint rather than something generic seen on
-                  google or other maps.
-                </li>
-                <li>
-                  testers preferred Oleo Script Swash Caps over another type
-                  choice.
-                </li>
-              </ul>
             </p>
+            <ul>
+              <li>icons rather than just to show a simple paragraph.</li>
+              <li>
+                a branded waypoint rather than something generic seen on
+                google or other maps.
+              </li>
+              <li>
+                testers preferred Oleo Script Swash Caps over another type
+                choice.
+              </li>
+            </ul>
           </div>
           <div className={styles.cooTestResult}>
             <img src={images.CooTypeAB} alt="coo typeface choice" />

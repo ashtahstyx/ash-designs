@@ -5,9 +5,11 @@
   flex-wrap: nowrap;
   gap: 1rem;
   justify-content: flex-start;
+  overflow-x: auto;
 
   @media (min-width: $breakpoint-lg) {
     justify-content: center;
+    overflow-x: unset;
   }
 }
 

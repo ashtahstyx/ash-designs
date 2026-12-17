@@ -1,17 +1,19 @@
-@use '../../styles/variables' as *;
+@use "../../styles/variables" as *;
 
 .home {
   font-family: $font-family-secondary;
   position: relative;
   width: 100%;
-  height: auto;
+  flex: 1;
+  overflow: hidden;
   padding: 100px 0 0;
   color: $color-accent-light;
   background-color: $color-primary;
-  background-image: linear-gradient(rgba(16, 13, 0, 0.7), rgba(16, 13, 0, 1)),
-    url('../../assets/images/wallhaven-bg.jpg');
+  background-image:
+    linear-gradient(rgba(16, 13, 0, 0.7), rgba(16, 13, 0, 1)),
+    url("../../assets/images/a-hunt_porfoliobg_2.jpeg");
   background-size: cover;
-  background-position: center;
+  background-position: top center;
 
   @media (min-width: $breakpoint-lg) {
     padding: 50px;

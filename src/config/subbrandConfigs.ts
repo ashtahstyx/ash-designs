@@ -5,7 +5,7 @@ export const subbrandConfigs = {
       // { label: 'Garden Party', path: 'gardenparty' },
       { label: 'Loliware', path: '/loliware/web' },
       { label: 'Game Hive', path: '/gamehive/app' },
-      { label: 'Coo App', path: '/coo/date' },
+      { label: 'Coo App', path: '/coo/coo-about' },
       { label: 'Meet Ash', path: 'about' },
     ],
   },

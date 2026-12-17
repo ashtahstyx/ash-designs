@@ -19,7 +19,7 @@ function Header({ brandName, basePath, navItems }: HeaderProps) {
           src={images.LogoWhite}
           alt={`${brandName} Logo`}
         />
-        <h1>Designer, Front-end Developer</h1>
+        <h1>Developer, Designer</h1>
       </Link>
       <Nav basePath={basePath} navItems={navItems} />
       <div className={styles.desktopNav}>
