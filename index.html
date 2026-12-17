@@ -4,9 +4,29 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/ash-designs/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ash Designs – Graphic Designer & Front-end Developer</title>
-    <script type="module" crossorigin src="/ash-designs/assets/index-CoooNMnw.js"></script>
-    <link rel="stylesheet" crossorigin href="/ash-designs/assets/index-sGhCs3sS.css">
+    <title>Ash Designs – Developer & Designer</title>
+    <script>
+      // GitHub Pages SPA redirect recovery
+      // Converts the /?/path query string back into the real URL
+      // before React Router initialises, so direct loads and refreshes work.
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function (s) {
+            return s.replace(/~and~/g, '&');
+          });
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) +
+              decoded[0] +
+              (decoded[1] ? '&' + decoded[1].slice(1) : '') +
+              l.hash
+          );
+        }
+      })(window.location);
+    </script>
+    <script type="module" crossorigin src="/ash-designs/assets/index-DIFv9YYJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/ash-designs/assets/index-DokDBzqH.css">
   </head>
   <body>
     <div id="root"></div>
