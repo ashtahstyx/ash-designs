@@ -5,7 +5,7 @@ import {
   FaPinterest,
   FaRegCopyright,
 } from 'react-icons/fa';
-import { useParams } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import {
   subbrandConfigs,
   type SubbrandKey,
@@ -13,19 +13,19 @@ import {
 import styles from './Footer.module.scss';
 
 function Footer() {
-  const { subbrand } = useParams<{ subbrand: string }>();
-
-  function isSubbrandKey(key: string): key is SubbrandKey {
-    return key in subbrandConfigs;
-  }
-
-  if (!subbrand || !isSubbrandKey(subbrand)) return null;
+  const { pathname } = useLocation();
+  const firstSegment = pathname.split('/').filter(Boolean)[0] ?? '';
+  const subbrand: SubbrandKey = (firstSegment in subbrandConfigs)
+    ? firstSegment as SubbrandKey
+    : 'ah';
 
   const config = subbrandConfigs[subbrand];
+  const basePath = subbrand === 'ah' ? '' : `/${subbrand}`;
+
   return (
     <div className={styles.footer}>
       <NavList
-        basePath={`/${subbrand}`}
+        basePath={basePath}
         navItems={config.navItems}
         className={styles.footerList}
       />

@@ -2,7 +2,7 @@
   "name": "ash-designs",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://ashtahstyx.github.io/ah",
+  "homepage": "https://ashtahstyx.github.io/ash-designs",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist -r https://github.com/ashtahstyx/ah.git"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@szhsin/react-accordion": "^1.4.1",

@@ -13,12 +13,13 @@ type HeaderProps = {
 function Header({ brandName, basePath, navItems }: HeaderProps) {
   return (
     <header className={styles.header}>
-      <Link to={basePath} className={styles.headerLink}>
+      <Link to={basePath || '/'} className={styles.headerLink}>
         <img
           className={styles.headerLogo}
           src={images.LogoWhite}
           alt={`${brandName} Logo`}
         />
+
         <h1>Developer, Designer</h1>
       </Link>
       <Nav basePath={basePath} navItems={navItems} />

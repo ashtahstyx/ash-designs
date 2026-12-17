@@ -1,5 +1,5 @@
 import React from 'react';
-import { Outlet, Navigate, useParams } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
 import {
   subbrandConfigs,
   type SubbrandKey,
@@ -15,18 +15,15 @@ import CooHeader from '../Header/Coo/Header';
 import CooFooter from '../Footer/Coo/Footer';
 
 const BrandLayout: React.FC = () => {
-  const { subbrand } = useParams<{ subbrand: string }>();
+  const { pathname } = useLocation();
+  const firstSegment = pathname.split('/').filter(Boolean)[0] ?? '';
+  const subbrand: SubbrandKey = (firstSegment in subbrandConfigs)
+    ? firstSegment as SubbrandKey
+    : 'ah';
 
-  console.log('BrandLayout param:', subbrand);
+  const config = subbrandConfigs[subbrand];
+  const basePath = subbrand === 'ah' ? '' : `/${subbrand}`;
 
-  // Fallback if subbrand is missing or unknown
-  if (!subbrand || !(subbrand in subbrandConfigs)) {
-    return <Navigate to="/ah" replace />;
-  }
-
-  const config = subbrandConfigs[subbrand as SubbrandKey];
-
-  // Choose brand-specific header/footer
   const HeaderComponent =
     subbrand === 'gamehive'
       ? GameHiveHeader
@@ -49,7 +46,7 @@ const BrandLayout: React.FC = () => {
     <div className="layout">
       <HeaderComponent
         brandName={config.name}
-        basePath={`/${subbrand}`}
+        basePath={basePath}
         navItems={config.navItems}
       />
 

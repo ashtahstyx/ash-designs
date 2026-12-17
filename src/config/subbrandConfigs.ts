@@ -13,7 +13,7 @@ export const subbrandConfigs = {
     name: 'Game Hive',
     navItems: [
       { label: 'App', path: 'app' },
-      { label: 'Back', path: '/ah' },
+      { label: 'Back', path: '/' },
     ],
   },
   coo: {
@@ -22,7 +22,7 @@ export const subbrandConfigs = {
       { label: 'About', path: 'coo-about' },
       { label: 'Brand', path: 'coo-brand' },
       { label: 'Process', path: 'coo-process' },
-      { label: 'Back', path: '/ah' },
+      { label: 'Back', path: '/' },
     ],
   },
   loliware: {
@@ -32,7 +32,7 @@ export const subbrandConfigs = {
       { label: 'Website', path: 'web' },
       { label: 'Branding', path: 'brand' },
       { label: 'Process', path: 'process' },
-      { label: 'Back', path: '/ah' },
+      { label: 'Back', path: '/' },
     ],
   },
 } as const;
